@@ -1,0 +1,11 @@
+{
+  "extends": "@handijitcom/config/tsconfig/library.json",
+  "compilerOptions": {
+    // Hermes runs ES2022; React Native has no DOM.
+    "target": "ES2022",
+    "lib": ["ES2023"],
+    "types": []
+  },
+  // src/ holds the Codegen spec, which lib/ imports.
+  "include": ["lib", "src"]
+}
