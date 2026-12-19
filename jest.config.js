@@ -1,6 +1,6 @@
 // Jest, not Vitest: React Native's own test environment (istisna: NPM_PACKAGE §1/§12 Vitest →
 // Jest for React Native packages; gerekçe: RN's Flow sources and native module mocks only run
-// under @react-native/jest-preset; sahibin kararı, 15 Aralık 2026).
+// under @react-native/jest-preset, REACT_NATIVE_APP §16).
 module.exports = {
   preset: "@react-native/jest-preset",
   // Every test runs against a mocked iOS module (__tests__/native-mock.ts).
